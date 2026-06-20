@@ -19,7 +19,7 @@ INTRO = [
     md(
         "# Data Structures & Algorithms — A Learning Notebook\n"
         "\n"
-        "A hands-on tour of the **10 data structures and algorithms that show up "
+        "A hands-on tour of the **11 data structures and algorithms that show up "
         "most often in coding interviews** — built to *learn the ideas*, not to "
         "rehearse interview theatrics.\n"
         "\n"
@@ -69,6 +69,7 @@ INTRO = [
         "| K largest/closest, merge K, running median | heap | 8 |\n"
         "| grids, dependencies, connectivity, shortest hop | graph traversal | 9 |\n"
         "| count ways / min-max cost with overlapping subproblems | dynamic programming | 10 |\n"
+        "| generate ALL combinations/permutations/subsets, explore choices | backtracking | 11 |\n"
         "\n"
         "Memorize this table and half of interview problem-solving becomes "
         "*pattern lookup*."
@@ -82,7 +83,7 @@ OUTRO = [
         "\n"
         "**Suggested order** (each builds on the last): Arrays & Hashing → Two "
         "Pointers → Sliding Window → Binary Search → Stacks & Queues → Linked "
-        "Lists → Trees → Heaps → Graphs → Dynamic Programming.\n"
+        "Lists → Trees → Heaps → Graphs → Dynamic Programming → Backtracking.\n"
         "\n"
         "**A 4-week loop:** one or two topics per week — re-derive the reference "
         "implementation from scratch, then grind 5–10 fresh problems per topic on "
@@ -102,8 +103,9 @@ OUTRO = [
         "| Heaps | Kth Largest · K Closest Points · Merge K Lists · Find Median from Stream |\n"
         "| Graphs | Number of Islands · Course Schedule · Connected Components · Word Ladder |\n"
         "| Dynamic Programming | Climbing Stairs · Coin Change · Longest Increasing Subsequence · House Robber |\n"
+        "| Backtracking | Subsets · Permutations · Combination Sum · N-Queens · Word Search |\n"
         "\n"
-        "The patterns repeat far more than they vary. Master these ten and most "
+        "The patterns repeat far more than they vary. Master these eleven and most "
         "new problems become *\"oh, this is a sliding window with a twist.\"* 🎯"
     )
 ]
@@ -111,7 +113,7 @@ OUTRO = [
 
 def build_cells():
     cells = list(INTRO)
-    for i in range(1, 11):
+    for i in range(1, 12):
         mod = importlib.import_module(f"topic_{i:02d}")
         cells.extend(mod.CELLS)
     cells.extend(OUTRO)

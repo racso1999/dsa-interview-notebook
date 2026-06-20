@@ -1,12 +1,12 @@
 # DSA Interview Notebook
 
-A hands-on Jupyter notebook that teaches the **10 data structures & algorithms that show up most often in coding interviews** — built to *learn the ideas*, not to rehearse interview theatrics.
+A hands-on Jupyter notebook that teaches the **11 data structures & algorithms that show up most often in coding interviews** — built to *learn the ideas*, not to rehearse interview theatrics.
 
 Pure Python 3, **standard library only** — no installs. Open [`dsa_interview_prep.ipynb`](dsa_interview_prep.ipynb) and run top to bottom.
 
 ## What's inside
 
-Each of the 10 topics follows the same rhythm:
+Each of the 11 topics follows the same rhythm:
 
 1. **Intuition** — the mental model and *when* to reach for it
 2. **Reference implementation** — minimal, heavily commented
@@ -28,6 +28,7 @@ Each of the 10 topics follows the same rhythm:
 | 8 | Heaps / Priority Queues | Kth Largest · K Closest Points · Median from Stream |
 | 9 | Graphs | Number of Islands · Course Schedule · Union-Find Components |
 | 10 | Dynamic Programming | Climbing Stairs · Coin Change · Longest Increasing Subsequence |
+| 11 | Backtracking | Subsets · Permutations · Combination Sum |
 
 ## How to study
 
@@ -49,7 +50,7 @@ The notebook is generated from modular source in [`build/`](build/) — one `top
 ```bash
 cd build
 python3 verify_topic.py topic_01   # run a single topic's cells & assert tests pass
-python3 assemble.py                # stitch intro + 10 topics + outro into the .ipynb
+python3 assemble.py                # stitch intro + 11 topics + outro into the .ipynb
 ```
 
 `assemble.py` executes every code cell during the build and embeds the captured output, so the committed notebook always reflects passing tests.
