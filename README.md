@@ -41,3 +41,15 @@ jupyter notebook dsa_interview_prep.ipynb
 ```
 
 Or open it directly in VS Code / JupyterLab. The notebook ships with all outputs (traces + ✅ test results) already embedded, so you can read it without executing.
+
+## Regenerating the notebook
+
+The notebook is generated from modular source in [`build/`](build/) — one `topic_NN.py` per topic plus the assembler. To rebuild after editing a topic:
+
+```bash
+cd build
+python3 verify_topic.py topic_01   # run a single topic's cells & assert tests pass
+python3 assemble.py                # stitch intro + 10 topics + outro into the .ipynb
+```
+
+`assemble.py` executes every code cell during the build and embeds the captured output, so the committed notebook always reflects passing tests.
